@@ -90,8 +90,14 @@ export function Navbar() {
   const user = (session?.user as AuthUser | undefined) ?? null;
   const role = normalizeRole(user?.role);
 
+  // The prerendered "/" page can be rendered under a different pathname than the
+  // browser sees, so mark the active link only after hydration.
+  const [hydrated, setHydrated] = React.useState(false);
+  React.useEffect(() => setHydrated(true), []);
+
   const isActive = (href: string) =>
-    href === "/" ? pathname === "/" : pathname === href || pathname.startsWith(href + "/");
+    hydrated &&
+    (href === "/" ? pathname === "/" : pathname === href || pathname.startsWith(href + "/"));
 
   const handleLogout = async () => {
     setSigningOut(true);
