@@ -1,7 +1,7 @@
 import type { NextConfig } from "next";
 
 const apiUrl = (
-  process.env.NEXT_PUBLIC_API_URL || "https://pixelmartserver-three.vercel.app"
+  process.env.NEXT_PUBLIC_API_URL || "https://pixelmartserversite.vercel.app"
 ).replace(/\/+$/, "");
 
 const nextConfig: NextConfig = {

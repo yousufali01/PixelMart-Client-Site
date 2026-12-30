@@ -3,7 +3,7 @@ import type { MetadataRoute } from "next";
 import { getAllProducts } from "@/lib/api";
 
 export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
-  const baseUrl = (process.env.NEXT_PUBLIC_APP_URL || "https://pixelmartclient.vercel.app").replace(
+  const baseUrl = (process.env.NEXT_PUBLIC_APP_URL || "https://pixelmartclientsite.vercel.app").replace(
     /\/+$/,
     ""
   );

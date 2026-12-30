@@ -23,7 +23,7 @@ const sora = Sora({
 });
 
 export const metadata: Metadata = {
-  metadataBase: new URL(process.env.NEXT_PUBLIC_APP_URL || "https://pixelmartclient.vercel.app"),
+  metadataBase: new URL(process.env.NEXT_PUBLIC_APP_URL || "https://pixelmartclientsite.vercel.app"),
   title: {
     default: "PixelMart — Premium Digital Products for Modern Builders",
     template: "%s | PixelMart",

@@ -6,7 +6,7 @@
 
 PixelMart is a full-stack, multi-vendor marketplace for UI kits, Next.js templates, design systems, 3D icons, fonts and other downloadable assets. Buyers discover and pay for products securely, sellers manage their own storefronts, and admins moderate the whole platform.
 
-[![Live Demo](https://img.shields.io/badge/Live_Demo-pixelmartclient.vercel.app-7057FF?style=for-the-badge&logo=vercel&logoColor=white)](https://pixelmartclient.vercel.app)
+[![Live Demo](https://img.shields.io/badge/Live_Demo-pixelmartclientsite.vercel.app-7057FF?style=for-the-badge&logo=vercel&logoColor=white)](https://pixelmartclientsite.vercel.app)
 [![Backend Repo](https://img.shields.io/badge/Backend-pixelmart--server-10152B?style=for-the-badge&logo=github&logoColor=white)](https://github.com/yousufali01/pixelmart-server)
 
 ![Next.js](https://img.shields.io/badge/Next.js_15-000000?style=flat-square&logo=nextdotjs&logoColor=white)
@@ -149,6 +149,6 @@ Browser ──► Next.js (Vercel) ──rewrites──► Express API (pixelmar
 
 ## 🔗 Links
 
-- **Live site:** https://pixelmartclient.vercel.app
+- **Live site:** https://pixelmartclientsite.vercel.app
 - **Backend repository:** https://github.com/yousufali01/pixelmart-server
 - **Author:** [@yousufali01](https://github.com/yousufali01)

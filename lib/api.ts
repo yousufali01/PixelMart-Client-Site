@@ -24,7 +24,7 @@ import {
  */
 
 const API_URL = (
-  process.env.NEXT_PUBLIC_API_URL || "https://pixelmartserver-three.vercel.app"
+  process.env.NEXT_PUBLIC_API_URL || "https://pixelmartserversite.vercel.app"
 ).replace(/\/+$/, "");
 const TIMEOUT_MS = 8000;
 const REVALIDATE_SECONDS = 60;
